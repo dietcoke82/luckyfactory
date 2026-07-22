@@ -1,0 +1,24 @@
+{
+  "name": "luckyfactory",
+  "version": "0.1.0",
+  "description": "LuckyFactory - HTML5 casual merge game (Playlinks portfolio project)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src tests",
+    "lint:fix": "eslint src tests --fix",
+    "format": "prettier --write \"src/**/*.js\" \"tests/**/*.js\""
+  },
+  "dependencies": {
+    "phaser": "^3.80.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.9.1",
+    "eslint": "^9.9.1",
+    "prettier": "^3.3.3",
+    "vite": "^5.4.6"
+  }
+}
